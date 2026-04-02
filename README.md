@@ -1,5 +1,5 @@
  # 👋 Hi, I'm Ndabezihle Moyo
-# 🔐 Junior Network Security Engineer | Cybersecurity Enthusiast
+# 🔐 Junior IT Administrator|Network Security Engineer | Cybersecurity Enthusiast
  # <h2>👨‍💻 Software Development Projects :</h2>
 - [The project demonstrates practical cybersecurity and networking skills such as packet analysis, protocol inspection, and threat detection](https://github.com/moyo333/moyonetwork)
 - [Coding project](https://moyodev02.netlify.app/)
