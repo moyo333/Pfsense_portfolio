@@ -56,4 +56,4 @@ To become a Network Security Engineer and Cybersecurity Analyst / Penetration Te
 
 #<h2>📫 Contact Information</h2>
 #💼 LinkedIn:  (www.linkedin.com/in/ndabezinhle-moyo-b9a776363)
-#📧 Email: ( brandabezinhlemoyo81@gmail.com)
+ 
