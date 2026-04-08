@@ -54,6 +54,6 @@
 <h2>🎯 Career Objective</h2>
 To become a Network Security Engineer and Cybersecurity Analyst / Penetration Tester, contributing to the protection and security of modern digital infrastructures while continuously improving my technical and analytical skills.
 
-#<h2>📫 Contact Information</h2>
-#💼 LinkedIn:  (www.linkedin.com/in/ndabezinhle-moyo-b9a776363)
+ 
+ 
  
